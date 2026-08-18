@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_anova_glm",
+  "source_file": "SAS Code/Hypothesis_and_ANOVA_tests.sas",
+  "source_blob_sha": "58dab5b34c345fe1a81b71c569235bdeeddd16b9",
+  "source_commit": "1f00481992de633d4dc9220917601009c8f9963a",
+  "notes": "PROC GLM ANOVA on the full model, run against the same 24-row mock sample. With only 24 rows the Seasons x Holiday x Functioning_Day design has empty cells, so GLM reports Type I (sequential) SS instead of Type III per documented SAS behavior for rank-deficient designs -- this is expected statistical behavior, not a bug, and is pinned as such."
+}

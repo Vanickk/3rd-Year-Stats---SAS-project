@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-18T14:39:01Z",
+  "_captured_run_id": "r_e95fec9bcfb9472099117c250661865d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Library PROJECT uses 1 concatenated paths.",
+    "NOTE: DATA project.group_7_train",
+    "NOTE: Processing inline DATALINES (24 lines)",
+    "NOTE: Read 24 rows from DATALINES."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

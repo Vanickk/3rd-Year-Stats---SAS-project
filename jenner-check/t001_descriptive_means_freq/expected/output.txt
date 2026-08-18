@@ -1,0 +1,54 @@
+                                      Descriptive Statistics for numeric variables
+
+                                                  The MEANS Procedure
+
+ Variable                     N             Mean         Std Dev         Minimum          Maximum
+ ------------------------------------------------------------------------------------------------
+ Temperature                 24       12.5083333      11.6147177      -6.0000000       34.2000000
+ Humidity                    24       55.1666667      18.0931567      28.0000000       96.0000000
+ Wind_speed                  24        1.7375000       1.1687275       0.4000000        5.3000000
+ Visibility                  24     1484.2916667     591.6672448      87.0000000     2000.0000000
+ Dew_point_temperature       24        3.0666667      11.8813945     -18.6000000       24.7000000
+ Solar_Radiation             24        0.4262500       0.6881343       0.0000000        2.3800000
+ Rainfall                    24        0.0000000       0.0000000       0.0000000        0.0000000
+ Snowfall                    24        0.1125000       0.5511352       0.0000000        2.7000000
+ ------------------------------------------------------------------------------------------------
+
+                                   Descriptive stastistics for categorical variables
+
+                                                   The FREQ Procedure
+
+                                               Cumulative    Cumulative
+Rented_Bike_Count    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------------
+0                            9     37.50            9        37.50
+1                           15     62.50           24       100.00
+
+                                     Cumulative    Cumulative
+Seasons    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+1                  7     29.17            7        29.17
+2                  5     20.83           12        50.00
+3                  5     20.83           17        70.83
+4                  7     29.17           24       100.00
+
+                                     Cumulative    Cumulative
+Holiday    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+0                 20     83.33           20        83.33
+1                  4     16.67           24       100.00
+
+                                             Cumulative    Cumulative
+Functioning_Day    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------
+0                          3     12.50            3        12.50
+1                         21     87.50           24       100.00
+                              Descriptive Statistics for the rented bikes count variables
+
+                                                   The FREQ Procedure
+
+                                               Cumulative    Cumulative
+Rented_Bike_Count    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------------
+0                            9     37.50            9        37.50
+1                           15     62.50           24       100.00

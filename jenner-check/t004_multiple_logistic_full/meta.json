@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_multiple_logistic_full",
+  "source_file": "SAS Code/MultipleLogisticRegression.sas",
+  "source_blob_sha": "db823ee1f49fc1f6e52ee428a75f6bbfeb67096a",
+  "source_commit": "1f00481992de633d4dc9220917601009c8f9963a",
+  "notes": "Full multiple logistic regression model (all predictors, CLASS Seasons/Holiday/Functioning_Day), run against the same 24-row mock sample."
+}

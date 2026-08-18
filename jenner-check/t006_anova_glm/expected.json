@@ -1,0 +1,22 @@
+{
+  "_captured_at": "2026-08-18T14:39:01Z",
+  "_captured_run_id": "r_2845da50bc544a088ad1e7725f9fe0a0",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Library PROJECT uses 1 concatenated paths.",
+    "NOTE: DATA project.group_7_train",
+    "NOTE: Processing inline DATALINES (24 lines)",
+    "NOTE: Read 24 rows from DATALINES."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "PROC GLM: the Type III sums of squares are not computed for this design. It has empty cells, so the model has aliased coefficients and the partial sums of squares are not estimable. The Type I (sequential) sums of squares are reported instead."
+    ]
+  }
+}

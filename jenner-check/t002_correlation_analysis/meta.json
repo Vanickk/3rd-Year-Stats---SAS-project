@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_correlation_analysis",
+  "source_file": "SAS Code/correlationAnalysis.sas",
+  "source_blob_sha": "faba2241bac98f0cc0d8b40fee242fbd6eca9403",
+  "source_commit": "1f00481992de633d4dc9220917601009c8f9963a",
+  "notes": "PROC CORR + PROC FREQ/CHISQ portion of the correlation script, run against the same 24-row mock sample."
+}

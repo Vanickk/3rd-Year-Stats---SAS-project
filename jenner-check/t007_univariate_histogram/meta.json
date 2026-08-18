@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_univariate_histogram",
+  "source_file": "SAS Code/DescriptiveAnalysis.sas",
+  "source_blob_sha": "e52ee98a6da667e1a15d51204de579cd93853236",
+  "source_commit": "1f00481992de633d4dc9220917601009c8f9963a",
+  "notes": "PROC UNIVARIATE + Histogram portion of the descriptive-statistics script, run against the same 24-row mock sample."
+}
