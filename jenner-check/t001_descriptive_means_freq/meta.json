@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_descriptive_means_freq",
+  "source_file": "SAS Code/DescriptiveAnalysis.sas",
+  "source_blob_sha": "e52ee98a6da667e1a15d51204de579cd93853236",
+  "source_commit": "1f00481992de633d4dc9220917601009c8f9963a",
+  "notes": "PROC MEANS + PROC FREQ portion of the descriptive-statistics script, run against a 24-row inline mock sample built from the Seoul Bike Sharing Demand schema (same columns/types as project.group_7_train). Self-contained (data step + libname folded into script.sas, table in WORK) so it also runs standalone via /v1/quick."
+}

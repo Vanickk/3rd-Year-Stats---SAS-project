@@ -1,0 +1,63 @@
+                         Simple Logistic regression model for Temperature vs. Rented_Bike_Count
+
+             The LOGISTIC Procedure             
+               Model Information                
+
+Data Set                   PROJECT.GROUP_7_TRAIN
+Response Variable          Rented_Bike_Count    
+Number of Response Levels  2                    
+Model                      binary logit         
+Optimization Technique     Fisher's scoring     
+
+Number of Observations Read        24
+Number of Observations Used        24
+
+                Response Profile                 
+  Probability modeled is Rented_Bike_Count='1'   
+
+Ordered Value  Rented_Bike_Count  Total Frequency
+-------------  -----------------  ---------------
+            1  0                                9
+            2  1                               15
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC                33.755                    27.071
+SC                 34.933                    29.427
+-2 Log L           31.755                    23.071
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio      8.6837         1      0.0032
+Score                 7.2230         1      0.0072
+Wald                  5.1308         1      0.0235
+
+                  Analysis of Maximum Likelihood Estimates                  
+
+Parameter          DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+-----------  --------  --------  --------------  ---------------  ----------
+Intercept           1   -0.9687          0.7341           1.7414      0.1870
+Temperature         1    0.1468          0.0648           5.1308      0.0235
+
+                 Odds Ratio Estimates                  
+
+                             95% Wald Confidence Limits
+Effect       Point Estimate                            
+-----------  --------------  ------------  ------------
+Temperature           1.158         1.020         1.315
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      83.7  Somers' D     0.674
+Percent Discordant      16.3  Gamma         0.674
+Percent Tied             0.0  Tau-a         0.330
+Pairs                    135  c             0.837
+

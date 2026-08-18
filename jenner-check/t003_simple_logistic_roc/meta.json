@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_simple_logistic_roc",
+  "source_file": "SAS Code/simpleLogisticRegression.sas",
+  "source_blob_sha": "72382cad276c1e1fd5d92879bc798c9b92cf0ef3",
+  "source_commit": "1f00481992de633d4dc9220917601009c8f9963a",
+  "notes": "Simple logistic regression (Rented_Bike_Count ~ Temperature) with ROC plot, run against the same 24-row mock sample."
+}

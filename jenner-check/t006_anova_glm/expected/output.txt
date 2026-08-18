@@ -1,0 +1,39 @@
+         The GLM Procedure         
+      Class Level Information      
+
+Class              Levels  Values  
+---------------  --------  --------
+Seasons                 4  1 2 3 4 
+Holiday                 2  0 1     
+Functioning_Day         2  0 1     
+
+Number of Observations Read        24
+Number of Observations Used        24
+
+                            The GLM Procedure                             
+                  Dependent Variable: rented_bike_count                   
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                  13         4.51913      0.34763      3.14    0.0384
+Error                  10         1.10587      0.11059                    
+Corrected Total        23         5.62500                                 
+
+R-Square  Coeff Var  Root MSE  Rented_Bike_Count Mean
+--------  ---------  --------  ----------------------
+0.803402   53.20728  0.332546                0.625000
+
+Source                       DF  Type I SS  Mean Square   F Value    Pr > F
+---------------------  --------  ---------  -----------  --------  --------
+Hour                          1    0.52389      0.52389      4.74    0.0546
+Temperature                   1    1.50696      1.50696     13.63    0.0042
+Humidity                      1    0.03892      0.03892      0.35    0.5662
+Wind_speed                    1    0.59176      0.59176      5.35    0.0433
+Visibility                    1    0.01155      0.01155      0.10    0.7532
+Dew_point_temperature         1    0.22630      0.22630      2.05    0.1831
+Solar_Radiation               1    0.10802      0.10802      0.98    0.3463
+Snowfall                      1    0.12223      0.12223      1.11    0.3178
+Seasons                       3    0.41903      0.13968      1.26    0.3390
+Holiday                       1    0.10705      0.10705      0.97    0.3484
+Functioning_Day               1    0.86342      0.86342      7.81    0.0190
+
